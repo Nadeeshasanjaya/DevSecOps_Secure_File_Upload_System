@@ -15,6 +15,8 @@ public class FileEntity {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+
+
     private String originalFileName;
 
     private String storedFileName;
@@ -28,6 +30,8 @@ public class FileEntity {
     private LocalDateTime uploadDate;
 
     private String uploadedBy;
+
+    private String fileHash;
 
     // Explicit getters and setters
     public Long getId() {
